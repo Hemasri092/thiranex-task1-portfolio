@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact page for Ch. Hema Sri Lakshmi's student portfolio.">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact | Ch. Hema Sri Lakshmi">
+  <meta property="og:description" content="Contact page for Ch. Hema Sri Lakshmi's student portfolio.">
+  <title>Contact | Ch. Hema Sri Lakshmi</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Ch. Hema Sri Lakshmi home">HEMA<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="projects.html" >Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container">
+  <section class="page-intro"><p class="eyebrow">Say hello</p><h1>Let’s <span class="gradient">connect.</span></h1><p class="lead">Have a question or want to share feedback? Use the form below.</p></section>
+  <section class="section two-col">
+    <div class="panel"><h2>Contact form</h2><p class="muted">All fields are required. Your details are only used in this page's front-end demo; no message is sent or stored.</p>
+      <form id="contact-form">
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-help"><span class="help" id="name-help">Enter at least 2 characters.</span></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" required></div>
+        <div class="field"><label for="message">Message</label><textarea id="message" name="message" required minlength="10" aria-describedby="message-help"></textarea><span class="help" id="message-help">Please write at least 10 characters.</span></div>
+        <button class="button primary" type="submit">Validate message</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <aside class="panel"><h2>Profile</h2><p><strong>Ch. Hema Sri Lakshmi</strong></p><p class="muted">Student</p><p class="muted">Add your professional email and social profile links here when you are ready to publish them.</p><p class="help">Note: To receive real messages, connect this form to a secure backend or a trusted form-handling service.</p></aside>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year">2026</span> Ch. Hema Sri Lakshmi · Student Portfolio</p>
+    <p>Built with semantic HTML, CSS & JavaScript.</p>
+  </div>
+</footer>
+</body>
+</html>
